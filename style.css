@@ -10,10 +10,11 @@
 }
 
 @font-face {
-    font-family: Marker;
-    src: url("fonts/permanent-marker.ttf") format("truetype");
-    font-weight: normal;
+    font-family: 'PermanentMarker';
+    src: url('./fonts/permanent-marker.ttf') format('truetype');
+    font-weight: 400;
     font-style: normal;
+    font-display: swap;
 }
 
 /* GENERAL SETTINGS */
@@ -68,7 +69,7 @@ a {
 
 .side-logo span {
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
     font-size: 16px;
     letter-spacing: 1px;
     white-space: nowrap;
@@ -105,7 +106,7 @@ a {
 .site-header nav a:hover,
 .site-header nav a.active {
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
 }
 
 /* HOME PAGE HERO */
@@ -190,7 +191,7 @@ a {
     padding-right: 20px;
     white-space: nowrap;
     color: white;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
     font-size: 22px;
     font-weight: normal;
     letter-spacing: 3px;
@@ -247,7 +248,7 @@ a {
     min-height: 40px;
     padding-left: 48px;
     counter-increment: track;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
     font-size: 13px;
     letter-spacing: 1px;
 }
@@ -320,7 +321,7 @@ a {
 .countdown-message {
     margin-top: 22px;
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
     font-size: 12px;
     letter-spacing: 3px;
 }
@@ -351,7 +352,7 @@ a {
 .solo-signature,
 .spotify h2 span {
     color: #c51f2b;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
     font-size: 0.9em;
     font-style: normal;
 }
@@ -1018,7 +1019,7 @@ textarea:focus-visible {
 
 .inspiration-copy .kicker {
     color: #ed202b;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
     font-size: 13px;
 }
 
@@ -1155,8 +1156,7 @@ textarea:focus-visible {
 
 .spotify h2 span {
     color: #ed202b;
-    font-family: Marker, cursive;
-}
+    font-family: 'PermanentMarker', cursive
 
 .spotify-word img {
     width: 150px;
@@ -1208,7 +1208,7 @@ footer {
 
 .spotify h2 span {
     color: #d10000;
-    font-family: Marker, cursive !important;
+    font-family: 'PermanentMarker', cursive !important;
 }
 
 /* FIX MERCH IMAGE SPACING AND SIDEWAYS OVERFLOW */
@@ -1311,7 +1311,7 @@ footer {
 
 .checkout-heading h2 span {
     color: #e00020;
-    font-family: Marker, cursive;
+    font-family: 'PermanentMarker', cursive
 }
 
 .checkout-heading h2 span {
