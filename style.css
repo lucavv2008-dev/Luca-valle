@@ -10,7 +10,7 @@
 }
 
 @font-face {
-    font-family: 'PermanentMarker';
+    font-family: 'PermanentMarker', cursive;
     src: url('./fonts/permanent-marker.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
